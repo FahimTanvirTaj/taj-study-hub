@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>TAJ STUDY HUB – তোমার সাফল্যের ডিজিটাল শিক্ষাসঙ্গী</title>
+<meta name="claude:search" content="TAJ STUDY HUB is a Bengali-language study website for Bangladeshi students in Class 6 to 10. It has MCQ practice, timed model tests, study notes and SSC preparation tips. The look is clean white with navy and sky-blue accents, like an ed-tech dashboard.">
+<meta name="description" content="TAJ STUDY HUB: ষষ্ঠ থেকে দশম শ্রেণির শিক্ষার্থীদের জন্য MCQ অনুশীলন, মডেল টেস্ট, স্টাডি নোট ও SSC প্রস্তুতি।">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#fff;--bg2:#f1f7fc;--ink:#0b2545;--mut:#4a607a;--sky:#0ea5e9;--sky2:#e0f2fe;--line:#d5e3f0;--ok:#0f7b4a;--okb:#dcf5e8;--no:#b42318;--nob:#fde7e5;--btn:#0b2545;--btnt:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08172b;--bg2:#0d2340;--ink:#e8f1fb;--mut:#a3b8cf;--sky:#38bdf8;--sky2:#0f3354;--line:#1f3d5f;--ok:#6ee7a8;--okb:#0f3a29;--no:#ffa59c;--nob:#4a1a16;--btn:#38bdf8;--btnt:#08172b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#08172b;--bg2:#0d2340;--ink:#e8f1fb;--mut:#a3b8cf;--sky:#38bdf8;--sky2:#0f3354;--line:#1f3d5f;--ok:#6ee7a8;--okb:#0f3a29;--no:#ffa59c;--nob:#4a1a16;--btn:#38bdf8;--btnt:#08172b;color-scheme:dark}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.75 'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em;font-weight:700}
+h1{font-size:clamp(2rem,6vw,3.4rem)}h2{font-size:clamp(1.5rem,4vw,2.1rem)}h3{font-size:1.15rem}
+p{margin:0 0 1em;max-width:68ch}a{color:inherit}
+.mut{color:var(--mut)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--btn);color:var(--btnt);padding:8px 14px;z-index:99}.skip:focus{left:8px;top:8px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:1120px;margin:auto;padding:10px 18px;display:flex;align-items:center;gap:14px}
+.logo{font-weight:700;font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:8px;letter-spacing:.02em}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-style:normal;font-size:.95rem}
+.logo b{color:var(--sky)}
+nav{margin-left:auto;display:flex;gap:2px}
+nav a{padding:7px 12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{background:var(--sky2)}nav a[aria-current=page]{background:var(--sky2);color:var(--ink);box-shadow:inset 0 -3px var(--sky)}
+#mb{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;color:var(--ink)}
+@media(max-width:900px){#mb{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);padding:8px 18px 14px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:11px 12px}}
+main{max-width:1120px;margin:auto;padding:0 18px}
+.pg{display:none;padding:36px 0 56px;animation:in .35s ease}.pg.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.btn{display:inline-block;background:var(--btn);color:var(--btnt);border:2px solid var(--btn);border-radius:10px;padding:9px 20px;font:600 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.o{background:none;color:var(--ink);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:10px 0 20px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.hero h1 span{display:block;color:var(--sky);font-size:.52em;font-weight:600;margin-top:.4em}
+.demo{background:var(--ink);color:#fff;border-radius:20px;padding:22px;box-shadow:0 18px 40px -18px #0b254599}
+.demo h3{color:#7dd3fc;font-size:.95rem}.demo .o{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 14px;border-radius:10px;border:1.5px solid #3c5a80;background:#12335c;color:#fff;font:inherit;cursor:pointer}
+.demo .o.ok{background:#14804f;border-color:#6ee7a8}.demo .o.no{background:#a32a20;border-color:#ffa59c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:18px 0 38px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;display:block;transition:border-color .2s,transform .2s}
+a.card:hover{border-color:var(--sky);transform:translateY(-3px)}
+.card.b{background:var(--bg2);border-color:transparent}
+.ic{width:42px;height:42px;border-radius:12px;background:var(--sky2);display:grid;place-items:center;font-size:1.3rem;margin-bottom:10px}
+.up{list-style:none;padding:0;margin:0}.up li{padding:12px 0;border-bottom:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.tab,.chip{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 16px;font:500 1rem inherit;font-family:inherit;cursor:pointer}
+.tab[aria-selected=true]{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
+.chip:hover{border-color:var(--sky);background:var(--sky2)}
+.panel{background:var(--bg2);border-radius:16px;padding:22px}
+.qb{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px;max-width:760px}
+.opt{display:block;width:100%;text-align:left;margin:9px 0;padding:11px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--sky)}.opt.sel{border-color:var(--sky);background:var(--sky2)}
+.opt.ok{border-color:var(--ok);background:var(--okb)}.opt.no{border-color:var(--no);background:var(--nob)}
+.prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:6px 0 16px}.prog i{display:block;height:100%;background:var(--sky);transition:width .3s}
+.meta{display:flex;justify-content:space-between;font-size:.92rem;color:var(--mut)}.tm{font-weight:700;color:var(--ink)}
+.fb{min-height:1.8em;font-weight:600;margin:6px 0}
+.score{font-size:3rem;font-weight:700;color:var(--sky);line-height:1.2}
+.rv{border-top:1px solid var(--line);padding:12px 0}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--bg)}summary{cursor:pointer;font-weight:600}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,textarea,select{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:80;max-width:90vw}#toast.s{opacity:1}
+footer{background:var(--ink);color:#cfe3f7;padding:30px 18px calc(30px + env(safe-area-inset-bottom,0px));margin-top:20px}footer div{max-width:1120px;margin:auto}footer b{color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">মূল অংশে যাও</a>
+<header><div class="bar">
+<a class="logo" href="#home" aria-label="TAJ STUDY HUB হোম"><i>T</i><span>TAJ <b>STUDY HUB</b></span></a>
+<button id="mb" aria-expanded="false" aria-controls="nv">মেনু</button>
+<nav id="nv" aria-label="প্রধান মেনু">
+<a href="#home">হোম</a><a href="#classes">শ্রেণি</a><a href="#mcq">MCQ অনুশীলন</a><a href="#test">মডেল টেস্ট</a><a href="#notes">স্টাডি নোট</a><a href="#ssc">SSC প্রস্তুতি</a><a href="#about">আমাদের কথা</a><a href="#contact">যোগাযোগ</a>
+</nav></div></header>
+<main id="main">
+
+<section class="pg" id="p-home">
+<div class="hero"><div>
+<h1>TAJ STUDY HUB<span>তোমার সাফল্যের ডিজিটাল শিক্ষাসঙ্গী।</span></h1>
+<p class="mut">ষষ্ঠ থেকে দশম শ্রেণির জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB) অনুসারী পড়ালেখার সঙ্গী। MCQ অনুশীলন করো, সময় ধরে মডেল টেস্ট দাও, আর SSC প্রস্তুতি এগিয়ে রাখো।</p>
+<div class="row"><a class="btn" href="#mcq">অনুশীলন শুরু করো</a><a class="btn o" href="#classes">শ্রেণি দেখো</a></div></div>
+<div class="demo" aria-label="দ্রুত অনুশীলন"><h3>এক নজরে চেষ্টা করো</h3><p id="dq">ত্রিভুজের তিন কোণের সমষ্টি কত?</p><div id="do"></div><p id="df" aria-live="polite" style="margin:6px 0 0;font-weight:600"></p></div></div>
+<h2>জনপ্রিয় শ্রেণি</h2>
+<div class="grid">
+<a class="card b" href="#classes" data-c="10"><div class="ic">🎓</div><h3>দশম শ্রেণি</h3><p class="mut">SSC পরীক্ষার চূড়ান্ত প্রস্তুতি</p></a>
+<a class="card b" href="#classes" data-c="9"><div class="ic">📘</div><h3>নবম শ্রেণি</h3><p class="mut">SSC-র ভিত্তি মজবুত করো</p></a>
+<a class="card b" href="#classes" data-c="8"><div class="ic">📗</div><h3>অষ্টম শ্রেণি</h3><p class="mut">বিষয়ভিত্তিক পড়াশোনা</p></a>
+</div>
+<h2>বিষয় ও সংগ্রহ</h2>
+<div class="grid">
+<a class="card" href="#mcq"><div class="ic">✅</div><h3>MCQ অনুশীলন</h3><p class="mut">গণিত, বিজ্ঞান ও বাংলাদেশ ও বিশ্বপরিচয়ের নমুনা প্রশ্ন।</p></a>
+<a class="card" href="#test"><div class="ic">⏱️</div><h3>মডেল টেস্ট</h3><p class="mut">টাইমারসহ পরীক্ষা, শেষে উত্তর পর্যালোচনা।</p></a>
+<a class="card" href="#notes"><div class="ic">📝</div><h3>স্টাডি নোট</h3><p class="mut">সংক্ষিপ্ত ব্যাখ্যা ও গুরুত্বপূর্ণ প্রশ্ন।</p></a>
+<a class="card" href="#ssc"><div class="ic">🏅</div><h3>SSC প্রস্তুতি</h3><p class="mut">রিভিশন চেকলিস্ট ও প্রস্তুতির কৌশল।</p></a>
+</div>
+<h2>সাম্প্রতিক হালনাগাদ</h2>
+<ul class="up"><li><b>নতুন:</b> সময়সীমাসহ মডেল টেস্ট এখন চালু।</li><li><b>নতুন:</b> MCQ অনুশীলনে তাৎক্ষণিক উত্তর যাচাই ও ফলাফলের সারসংক্ষেপ।</li><li><b>শীঘ্রই:</b> আরও বিষয় ও অধ্যায়ভিত্তিক প্রশ্ন যুক্ত হবে।</li></ul>
+</section>
+
+<section class="pg" id="p-classes">
+<h1>শ্রেণি ও বিষয়</h1>
+<p class="mut">শ্রেণি বেছে নিয়ে বিষয়ের তালিকা দেখো। যেসব বিষয়ে নমুনা প্রশ্ন আছে, সেগুলোতে ক্লিক করলে MCQ অনুশীলনে যাবে।</p>
+<div class="tabs" role="tablist" id="ct"></div>
+<div class="panel" id="cp" role="tabpanel"></div>
+</section>
+
+<section class="pg" id="p-mcq">
+<h1>MCQ অনুশীলন</h1>
+<p class="mut">প্রতিটি প্রশ্নে চারটি অপশন। উত্তর দিলেই সঠিক-ভুল জানতে পারবে।</p>
+<div class="qb" id="qm"></div>
+</section>
+
+<section class="pg" id="p-test">
+<h1>মডেল টেস্ট</h1>
+<p class="mut">বিষয় বেছে নাও। প্রতি টেস্টে ৩ মিনিট সময়। সময় শেষ হলে ফলাফল নিজে থেকেই হিসাব হবে।</p>
+<div class="qb" id="qt"></div>
+</section>
+
+<section class="pg" id="p-notes">
+<h1>স্টাডি নোট</h1>
+<p class="mut">সংক্ষিপ্ত ব্যাখ্যা ও অনুশীলনের জন্য গুরুত্বপূর্ণ প্রশ্ন। পূর্ণাঙ্গ পড়ার জন্য পাঠ্যবই অনুসরণ করো।</p>
+<details open><summary>গণিত: ত্রিভুজ</summary><p>ত্রিভুজের তিন কোণের সমষ্টি ১৮০°। সমবাহু ত্রিভুজের তিন বাহু সমান এবং প্রতিটি কোণ ৬০°। সমদ্বিবাহু ত্রিভুজের দুইটি বাহু সমান।</p><p><b>অনুশীলনের প্রশ্ন:</b> ত্রিভুজের তিন কোণের সমষ্টি ১৮০° প্রমাণ করো। ত্রিভুজের বহিঃস্থ কোণের সঙ্গে অন্তঃস্থ বিপরীত কোণদ্বয়ের সম্পর্ক কী?</p></details>
+<details><summary>বিজ্ঞান: সালোকসংশ্লেষণ</summary><p>সবুজ উদ্ভিদ সূর্যের আলো, পানি ও কার্বন ডাই-অক্সাইড ব্যবহার করে ক্লোরোফিলের সাহায্যে খাদ্য (গ্লুকোজ) তৈরি করে এবং অক্সিজেন ছাড়ে।</p><p><b>অনুশীলনের প্রশ্ন:</b> সালোকসংশ্লেষণের জন্য কী কী উপাদান লাগে? এই প্রক্রিয়ায় ক্লোরোফিলের ভূমিকা কী?</p></details>
+<details><summary>বাংলাদেশ ও বিশ্বপরিচয়: মুক্তিযুদ্ধ</summary><p>১৯৭১ সালের ২৬ মার্চ বাংলাদেশের স্বাধীনতা ঘোষণা করা হয়। নয় মাসের যুদ্ধ শেষে ১৬ ডিসেম্বর বিজয় অর্জিত হয়।</p><p><b>অনুশীলনের প্রশ্ন:</b> মুক্তিযুদ্ধের পটভূমি আলোচনা করো। স্বাধীনতা অর্জনে ছাত্র-জনতার ভূমিকা লেখো।</p></details>
+<div class="panel" style="margin-top:20px"><h3>PDF ও পাঠ্যবই</h3><p class="mut">অনুমোদন ছাড়া কোনো বই বা নোট এখানে PDF আকারে দেওয়া হয় না। সরকারি পাঠ্যবই NCTB-র নিজস্ব সাইট থেকে বিনামূল্যে পাওয়া যায়।</p><a class="btn" href="https://nctb.gov.bd" target="_blank" rel="noopener">NCTB ওয়েবসাইটে যাও</a></div>
+</section>
+
+<section class="pg" id="p-ssc">
+<h1>SSC প্রস্তুতি</h1>
+<p class="mut">নবম ও দশম শ্রেণির পাঠ্যক্রম নিয়ে গোছানো প্রস্তুতির জন্য।</p>
+<div class="grid">
+<div class="card b"><div class="ic">📚</div><h3>সংগ্রহ</h3><p class="mut">পাঠ্যবই ও বোর্ডের তথ্যের জন্য সরকারি সাইট ব্যবহার করো।</p><a href="https://nctb.gov.bd" target="_blank" rel="noopener">NCTB পাঠ্যবই</a></div>
+<div class="card b"><div class="ic">🧪</div><h3>বিষয়ভিত্তিক অনুশীলন</h3><p class="mut">নমুনা MCQ দিয়ে হাত ঝালাই করো।</p><a class="btn" href="#mcq">অনুশীলনে যাও</a></div>
+<div class="card b"><div class="ic">⏱️</div><h3>সময় ধরে পরীক্ষা</h3><p class="mut">পরীক্ষার মতো চাপে লেখার অভ্যাস করো।</p><a class="btn" href="#test">মডেল টেস্ট দাও</a></div>
+</div>
+<h2>রিভিশন চেকলিস্ট</h2>
+<div class="panel" id="ck"></div>
+<h2 style="margin-top:28px">প্রস্তুতির কৌশল</h2>
+<ul class="up"><li>প্রতিদিনের জন্য ছোট লক্ষ্য ঠিক করো এবং নিয়মিত পড়ো।</li><li>পাঠ্যবইকে মূল ভিত্তি ধরো; আগে বোঝো, তারপর মুখস্থ।</li><li>দুর্বল অধ্যায়ে বেশি সময় দাও।</li><li>প্রতি সপ্তাহে একবার সময় ধরে অনুশীলন করো।</li><li>পরীক্ষার আগে ঘুম ও বিশ্রামকে গুরুত্ব দাও।</li><li>পরীক্ষার রুটিন, সিলেবাস ও নির্দেশনা সবসময় শিক্ষাবোর্ড ও স্কুলের ঘোষণা থেকে মিলিয়ে নাও।</li></ul>
+</section>
+
+<section class="pg" id="p-about">
+<h1>আমাদের কথা</h1>
+<p>TAJ STUDY HUB বাংলাদেশের ষষ্ঠ থেকে দশম শ্রেণির শিক্ষার্থীদের জন্য তৈরি একটি বাংলা ভাষার শিক্ষামূলক প্ল্যাটফর্ম।</p>
+<div class="grid">
+<div class="card b"><h3>আমাদের লক্ষ্য</h3><p class="mut">সহজ, নির্ভরযোগ্য ও বিনামূল্যে অনুশীলনের সুযোগ দিয়ে প্রতিটি শিক্ষার্থীর প্রস্তুতিকে এগিয়ে নেওয়া।</p></div>
+<div class="card b"><h3>আমাদের নীতি</h3><p class="mut">বিষয়বস্তু NCTB পাঠ্যক্রমের সঙ্গে সামঞ্জস্যপূর্ণ রাখা হয়। আমরা বানানো উত্তর বা অনুমান-নির্ভর পরীক্ষার প্রশ্ন সাজেশন হিসেবে দিই না।</p></div>
+<div class="card b"><h3>মোবাইল-বান্ধব</h3><p class="mut">হালকা ও দ্রুত, যাতে ফোনে সহজে চলে।</p></div>
+</div>
+</section>
+
+<section class="pg" id="p-contact">
+<h1>যোগাযোগ ও মতামত</h1>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+<form id="cf" class="panel" novalidate><h3>বার্তা পাঠাও</h3>
+<label for="n">নাম</label><input id="n" required autocomplete="name">
+<label for="e">ইমেইল</label><input id="e" type="email" required autocomplete="email">
+<label for="t">বিষয়</label><select id="t"><option>প্রশ্ন</option><option>মতামত</option><option>ভুল জানাও</option></select>
+<label for="m">বার্তা</label><textarea id="m" rows="5" required></textarea>
+<p id="cm" aria-live="polite" style="margin:10px 0;font-weight:600"></p>
+<button class="btn" type="submit">বার্তা পাঠাও</button>
+<p class="mut" style="font-size:.85rem;margin-top:10px">ডেমো সংস্করণ: বার্তা এখনো সার্ভারে সংরক্ষিত হয় না।</p></form>
+<div class="panel"><h3>মতামত দাও</h3><p>এই সাইট কেমন লাগছে?</p><div class="row" id="fr"></div><p id="fm" aria-live="polite" style="margin-top:12px;font-weight:600"></p></div>
+</div>
+</section>
+</main>
+<footer><div><b>TAJ STUDY HUB</b><br>তোমার সাফল্যের ডিজিটাল শিক্ষাসঙ্গী।<br><small>বিষয়বস্তু শিক্ষামূলক অনুশীলনের জন্য। সরকারি পাঠ্যক্রমের সঠিক তথ্য NCTB থেকে যাচাই করো।</small></div></footer>
+<div id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const B={'গণিত':[['ত্রিভুজের তিন কোণের সমষ্টি কত?',['৯০°','১২০°','১৮০°','৩৬০°'],2],['√৬৪ এর মান কত?',['৪','৬','৮','১২'],2],['২x + ৩ = ১১ হলে x এর মান কত?',['২','৩','৪','৫'],2],['আয়তক্ষেত্রের ক্ষেত্রফল নির্ণয়ের সূত্র কোনটি?',['দৈর্ঘ্য + প্রস্থ','দৈর্ঘ্য × প্রস্থ','২ × (দৈর্ঘ্য + প্রস্থ)','দৈর্ঘ্য ÷ প্রস্থ'],1]],
+'বিজ্ঞান':[['পানির রাসায়নিক সংকেত কোনটি?',['CO₂','NaCl','H₂O','O₂'],2],['সালোকসংশ্লেষণে উদ্ভিদ কোন গ্যাস গ্রহণ করে?',['অক্সিজেন','নাইট্রোজেন','হাইড্রোজেন','কার্বন ডাই-অক্সাইড'],3],['মানবদেহে রক্ত সংবহনের মূল অঙ্গ কোনটি?',['ফুসফুস','যকৃৎ','হৃৎপিণ্ড','বৃক্ক'],2],['শব্দ কোথায় চলতে পারে না?',['বায়ু','পানি','কঠিন বস্তু','শূন্যস্থান'],3]],
+'বাংলাদেশ ও বিশ্বপরিচয়':[['বাংলাদেশের মুক্তিযুদ্ধ কত সালে সংঘটিত হয়?',['১৯৫২','১৯৬৬','১৯৭১','১৯৭৫'],2],['বাংলাদেশের জাতীয় ফুল কোনটি?',['গোলাপ','শাপলা','বেলি','কৃষ্ণচূড়া'],1],['বাংলাদেশের সংবিধান কার্যকর হয় কবে?',['২৬ মার্চ ১৯৭১','১৭ এপ্রিল ১৯৭১','১৬ ডিসেম্বর ১৯৭২','১৫ আগস্ট ১৯৭৫'],2],['বাংলাদেশের জাতীয় পশু কোনটি?',['হাতি','রয়েল বেঙ্গল টাইগার','হরিণ','গন্ডার'],1]]};
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('s');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('s'),2600)}
+/* routing */
+const R=['home','classes','mcq','test','notes','ssc','about','contact'];
+function route(){let h=location.hash.slice(1);if(!R.includes(h))h='home';document.querySelectorAll('.pg').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('#nv').classList.remove('open');$('#mb').setAttribute('aria-expanded','false');scrollTo(0,0);qs.forEach(q=>q.menu())}
+$('#mb').onclick=()=>{const o=$('#nv').classList.toggle('open');$('#mb').setAttribute('aria-expanded',o)};
+/* quiz engine */
+const qs=[];
+function quiz(id,mode){const box=$(id);let S,T;
+const api={menu};qs.push(api);
+function menu(){clearInterval(T);box.innerHTML='<h2>বিষয় বেছে নাও</h2><div class="row">'+Object.keys(B).map(s=>`<button class="btn" data-s="${s}">${s}</button>`).join('')+'</div>';box.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>start(b.dataset.s))}
+const fmt=s=>bn(String(Math.floor(s/60)).padStart(2,'0'))+':'+bn(String(s%60).padStart(2,'0'));
+function start(s){clearInterval(T);S={s,q:B[s],i:0,a:[],left:180};show();if(mode=='test')T=setInterval(()=>{S.left--;const t=box.querySelector('.tm');if(t)t.textContent=fmt(S.left);if(S.left<=0)end()},1000)}
+function show(){const q=S.q[S.i],n=S.q.length;
+box.innerHTML=`<div class="meta"><span>${S.s} · প্রশ্ন ${bn(S.i+1)}/${bn(n)}</span>${mode=='test'?`<span class="tm" aria-label="বাকি সময়">${fmt(S.left)}</span>`:''}</div><div class="prog"><i style="width:${S.i/n*100}%"></i></div><h3>${q[0]}</h3>`+q[1].map((o,k)=>`<button class="opt" data-k="${k}">${'কখগঘ'[k]}. ${o}</button>`).join('')+`<div class="fb" aria-live="polite"></div><button class="btn" id="nx" style="display:none">${S.i==n-1?'ফলাফল দেখো':'পরের প্রশ্ন'}</button>`;
+const os=box.querySelectorAll('.opt'),nx=box.querySelector('#nx');
+os.forEach(b=>b.onclick=()=>{const k=+b.dataset.k;S.a[S.i]=k;
+if(mode=='mcq'){os.forEach(x=>x.disabled=true);os[q[2]].classList.add('ok');if(k!=q[2])b.classList.add('no');box.querySelector('.fb').textContent=k==q[2]?'✔ সঠিক উত্তর!':'✘ ভুল। সঠিক উত্তর: '+q[1][q[2]]}
+else{os.forEach(x=>x.classList.remove('sel'));b.classList.add('sel')}
+nx.style.display='inline-block'});
+nx.onclick=()=>{S.i++;S.i<n?show():end()}}
+function end(){clearInterval(T);const n=S.q.length,sc=S.q.filter((q,i)=>S.a[i]===q[2]).length,p=Math.round(sc/n*100);
+box.innerHTML=`<h2>ফলাফল: ${S.s}</h2><div class="score">${bn(sc)}/${bn(n)}</div><p>সঠিক ${bn(sc)}টি, ভুল বা বাদ ${bn(n-sc)}টি · ${bn(p)}%</p><div class="row"><button class="btn" id="rt">আবার চেষ্টা করো</button><button class="btn o" id="bk">বিষয় বদলাও</button></div><h3 style="margin-top:22px">উত্তর পর্যালোচনা</h3>`+S.q.map((q,i)=>{const a=S.a[i],ok=a===q[2];return`<div class="rv"><b>${bn(i+1)}. ${q[0]}</b><br>${ok?'✔':'✘'} তোমার উত্তর: ${a==null?'উত্তর দেওয়া হয়নি':q[1][a]}<br>সঠিক উত্তর: ${q[1][q[2]]}</div>`}).join('');
+$(id+' #rt').onclick=()=>start(S.s);$(id+' #bk').onclick=menu}
+menu()}
+quiz('#qm','mcq');quiz('#qt','test');
+/* classes */
+const NB=['বাংলা','ইংরেজি','গণিত','বিজ্ঞান','বাংলাদেশ ও বিশ্বপরিচয়','ধর্ম ও নৈতিক শিক্ষা'];
+const CS={6:['বাংলা','ইংরেজি','গণিত','বিজ্ঞান','সামাজিক বিজ্ঞান','ডিজিটাল প্রযুক্তি','ধর্ম'],7:null,8:null,9:['বাংলা','ইংরেজি','গণিত','ধর্ম ও নৈতিক শিক্ষা','তথ্য ও যোগাযোগ প্রযুক্তি','বাংলাদেশ ও বিশ্বপরিচয়','বিজ্ঞান','পদার্থবিজ্ঞান','রসায়ন','জীববিজ্ঞান','উচ্চতর গণিত'],10:null};
+CS[7]=CS[8]=CS[6];CS[10]=CS[9];
+function cls(c){document.querySelectorAll('#ct .tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.c==c));
+$('#cp').innerHTML=`<h2>${bn(c)}ম শ্রেণি`.replace('৬ম','ষষ্ঠ').replace('৭ম','সপ্তম').replace('৮ম','অষ্টম').replace('৯ম','নবম').replace('১০ম','দশম')+`</h2><div class="row">`+CS[c].map(s=>`<button class="chip" data-s="${s}">${s}</button>`).join('')+`</div><p class="mut" style="margin-top:16px">অধ্যায়ভিত্তিক তালিকা পাঠ্যবইয়ের সূচিপত্র অনুযায়ী দেখো। শিক্ষাক্রম সংশোধনের কারণে বিষয় ও বইয়ের নাম বদলাতে পারে, তাই সর্বশেষ তথ্য NCTB থেকে মিলিয়ে নাও।</p><div class="row"><a class="btn" href="https://nctb.gov.bd" target="_blank" rel="noopener">পাঠ্যবই (NCTB)</a><a class="btn o" href="#notes">স্টাডি নোট</a></div>`;
+document.querySelectorAll('#cp .chip').forEach(b=>b.onclick=()=>{if(B[b.dataset.s]){location.hash='mcq'}else toast('এই বিষয়ের প্রশ্ন শীঘ্রই যুক্ত হবে। এখন আছে: গণিত, বিজ্ঞান, বাংলাদেশ ও বিশ্বপরিচয়।')})}
+$('#ct').innerHTML=[6,7,8,9,10].map(c=>`<button class="tab" role="tab" data-c="${c}">${{6:'ষষ্ঠ',7:'সপ্তম',8:'অষ্টম',9:'নবম',10:'দশম'}[c]} শ্রেণি</button>`).join('');
+document.querySelectorAll('#ct .tab').forEach(t=>t.onclick=()=>cls(t.dataset.c));
+document.querySelectorAll('[data-c]').forEach(a=>{if(a.tagName=='A')a.addEventListener('click',()=>cls(a.dataset.c))});
+cls(9);
+/* hero demo */
+const dq=B['গণিত'][0];$('#do').innerHTML=dq[1].map((o,k)=>`<button class="o" data-k="${k}">${o}</button>`).join('');
+document.querySelectorAll('#do .o').forEach(b=>b.onclick=()=>{const os=document.querySelectorAll('#do .o');os.forEach(x=>x.disabled=true);os[dq[2]].classList.add('ok');if(b.dataset.k!=dq[2])b.classList.add('no');$('#df').textContent=b.dataset.k==dq[2]?'✔ সঠিক! আরও অনুশীলন করো।':'✘ ভুল। সঠিক উত্তর ১৮০°।'});
+/* checklist */
+const ck=['পাঠ্যবইয়ের প্রতিটি অধ্যায় একবার পড়া শেষ','সূত্র ও সংজ্ঞার নিজস্ব নোট তৈরি','প্রতিটি বিষয়ে অন্তত একটি মডেল টেস্ট','দুর্বল অধ্যায় চিহ্নিত করে পুনরায় পড়া','পরীক্ষার আগে সংক্ষিপ্ত রিভিশন'];
+$('#ck').innerHTML=ck.map((t,i)=>`<label style="display:flex;gap:10px;align-items:center;font-weight:500;margin:6px 0"><input type="checkbox" style="width:20px;height:20px">${t}</label>`).join('');
+/* contact */
+$('#cf').onsubmit=e=>{e.preventDefault();const m=$('#cm');if(!$('#n').value.trim()||!/\S+@\S+\.\S+/.test($('#e').value)||!$('#m').value.trim()){m.style.color='var(--no)';m.textContent='নাম, সঠিক ইমেইল ও বার্তা লিখে আবার চেষ্টা করো।';return}m.style.color='var(--ok)';m.textContent='ধন্যবাদ! তোমার বার্তা গ্রহণ করা হয়েছে।';e.target.reset()};
+$('#fr').innerHTML=['😞','😐','🙂','😍'].map((x,i)=>`<button class="chip" style="font-size:1.5rem" aria-label="রেটিং ${bn(i+1)}">${x}</button>`).join('');
+document.querySelectorAll('#fr .chip').forEach(b=>b.onclick=()=>{$('#fm').textContent='মতামতের জন্য ধন্যবাদ!'});
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
